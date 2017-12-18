@@ -8,8 +8,6 @@ Red Hat JBoss Developer Studio est un IDE pour plusieurs langage de développeme
 #### Suivre les écran suivant
 
 ![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/1.PNG)
-![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/2.PNG)
-![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/3.PNG)
 
 #### Choisir la version de Java à utiliser
 
@@ -19,11 +17,17 @@ Red Hat JBoss Developer Studio est un IDE pour plusieurs langage de développeme
 
 ![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/5.PNG)
 ![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/6.PNG)
-![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/7.PNG)
-![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/8.PNG)
-![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/9.PNG)
-![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/10.PNG)
 
 #### Choisir le dossier de travail
 
 ![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/11.PNG)
+
+#### Passage en perspéctive JEE
+
+![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/12.PNG)
+
+#### Ajout des outils JBoss
+On va dans **Help** pour ajouter des nouveaux outils
+![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/13.PNG)
+Choisir les éléments suivants
+![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/14.PNG)
