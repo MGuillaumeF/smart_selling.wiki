@@ -28,6 +28,6 @@ Red Hat JBoss Developer Studio est un IDE pour plusieurs langage de développeme
 
 #### Ajout des outils JBoss
 On va dans **Help** pour ajouter des nouveaux outils
-![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/13.PNG)
+![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/13.png)
 Choisir les éléments suivants
-![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/14.PNG)
+![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/red-hat-jboss/14.png)
