@@ -10,7 +10,7 @@
 `sudo mysql -p`
 
 #### On créer la base de données pour l'application
-CREATE DATABASE `smart_selling`;
+``CREATE DATABASE `smart_selling`;``
 
 #### On créer un utilisateur pour l'application pour ne pas limiter les prévilèges accordés
 `CREATE USER 'username'@'localhost' IDENTIFIED BY 'password';`
