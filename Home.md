@@ -16,7 +16,7 @@ Les technologies choisi sont :
 1. Le langage de programmation pour le back-end : **JAVA/JEE**
 1. Le langage de programmation pour le front-end : **JavaScript**
 1. La base de données relationnel : **MySQL**
-1. Le serveur Web : **WildFly 11**
+1. Le serveur Web : **WildFly 10**
 1. Le système d'exploitation : **Ubuntu 16.04LTS**
 
 ## Base de données
