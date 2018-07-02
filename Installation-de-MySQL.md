@@ -1,7 +1,7 @@
 ### Présentation
 **MySQL** est le Système de Gestion de Base de Données qui permet de gérer la base de données relationnel pour l'application (le port par défaut est le port **3306**)
 
-#### Télécharger les paquets MySQL
+#### Télécharger les paquets MySQL (sous Windows installer WAMP)
 `sudo apt-get install mysql-server mysql-client`
 #### On définit l'utilisateur ROOT de MySQL
 ![](https://github.com/MGuillaumeF/smart_selling/blob/master/Ressources/Images/mysql/1.PNG)
