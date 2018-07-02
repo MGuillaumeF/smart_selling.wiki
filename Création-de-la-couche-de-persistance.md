@@ -13,7 +13,7 @@
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa9.PNG)
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa10.PNG)
 ### Création des Entities (Java) à partir des Tables (SQL)
-![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa11.PNG)
+![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa11.png)
 ### Choix des tables de la base de données
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa12.PNG)
 ### Définition des cardinalité
