@@ -1,11 +1,21 @@
-### Création du JPA
+## Création de la base de données dans MySQL
+On créer la base de données au format SQL dans MySQL pour permettre la création des Entities à partir des Tables  
+![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Database.png)
+
+## Création du JPA
+
+### Création du JPA Project
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa.PNG)
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa1.PNG)
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa2.PNG)
+### Ajouter le connecteur SGBD
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa3.PNG)
+### Choisir MySQL
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa4.PNG)
+### Ajouter le driver avec la version correspondant à votre librairie
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa5.PNG)
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa6.PNG)
+
 ### Ajout du .rar de MySQL
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa7.PNG)
 ### Choisir la base de données
