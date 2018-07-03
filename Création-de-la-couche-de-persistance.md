@@ -6,7 +6,6 @@ On créer la base de données au format SQL dans MySQL pour permettre la créati
 
 ### Création du JPA Project
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa.PNG)
-![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa1.PNG)
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa2.PNG)
 ### Ajouter le connecteur SGBD
 ![](https://raw.githubusercontent.com/MGuillaumeF/smart_selling/master/Ressources/Images/JPA/jpa3.PNG)
