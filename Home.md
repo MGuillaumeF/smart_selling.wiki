@@ -6,5 +6,6 @@
 1. [Installation de MySQL](https://github.com/MGuillaumeF/smart_selling/wiki/Installation-de-MySQL)
 
 ## Création des Projet
-1. [Création du projet (EAR)]()
+1. [Création du Projet (EAR)]()
+1. [Création de l'Entreprise JavaBeans (EJB)]()
 1. [Création de la couche de persistance (JPA)](https://github.com/MGuillaumeF/smart_selling/wiki/Cr%C3%A9ation-de-la-couche-de-persistance)
